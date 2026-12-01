@@ -2,7 +2,7 @@
     "1": {
         "titel": "Willkommen ❤️",
         "bild": "images/Tag1.jpg",
-        "text": "Hallo Papa, schön dass du jetzt mal mit dem Kalender dran bist. Ich hoffe er macht dir genauso viel Freude wie uns das Basteln und Befüllen gemacht hat."
+        "text": "Hallo Ihr Beiden, schön dass Ihr mich besuchen kommt. Ich hoffe es macht Euch genauso viel Freude den Kalender zu öffnen, wie uns das Basteln und Befüllen gemacht hat.❤️"
     },
     "2": {
         "titel": "Tag 2 🎄",
@@ -35,8 +35,8 @@
     },
     "8": {
         "titel": "Tag 8 🎄",
-        "bild": "images/Tag8.jpg",
-        "text": "Hallo Papa, ich bin schon auf dem Weg, damit alle Geschenke püntklich da sind.❤️"
+        "bild": "images/Tag8.jpg"
+        
     },
     "9": {
         "titel": "Tag 9 🎄",
@@ -51,7 +51,7 @@
     "11": {
         "titel": "Tag 11 🎄",
         "bild": "images/Tag11.jpg",
-        "text": "❤️ Ich Liebe dich mein Engel und bin glücklich dich zu haben. ❤️"
+        "text": "❤️ Wir freuen uns uns schon drauf Euch Weihnachten zu sehen. ❤️"
     },
     "12": {
         "titel": "Tag 12 🎄",
@@ -60,8 +60,8 @@
     },
     "13": {
         "titel": "Tag 13 🎄",
-        "bild": "images/Tag13.jpg",
-        "text": "Ich bin schonmal nach Anklam geritten um alles vorzubereiten.😊"
+        "bild": "images/Tag13.jpg"
+
     },
     "14": {
         "titel": "Tag 14 🎄",
@@ -116,6 +116,6 @@
     "24": {
         "titel": "Tag 24 🎄",
         "bild": "images/Tag24.jpg",
-        "text": "Der Advent ist vorbei, alle Türchen sind geöffnet und Weihnachten ist endlich da.\n\nWir hoffen Dir hat Dein Kalender gefallen und Du hattest Spaß beim öffnen. ❤️🎄"
+        "text": "Der Advent ist vorbei, alle Türchen sind geöffnet und Weihnachten ist endlich da.\n\nWir hoffen Euch hat der Kalender gefallen und Ihr hattet Spaß beim öffnen. ❤️🎄"
     }
 }
