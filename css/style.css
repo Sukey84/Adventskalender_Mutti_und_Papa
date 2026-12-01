@@ -280,3 +280,9 @@
 body{
     background-color: #9c764f;
 }
+
+.footer-bereich{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
