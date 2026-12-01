@@ -113,7 +113,7 @@ doors.forEach((door) => {
                 "Nicht schummeln 😄";
 
             modalText.textContent =
-                "Hallo Papa. Sei nicht so neugierig. Die Überraschung wartet noch auf ihren großen Tag. 🎄✨";
+                "Da ist aber jemand neugierig 😉. Die Überraschung wartet noch auf ihren großen Tag. 🎄✨";
 
             modal.style.display =
                 "block";
