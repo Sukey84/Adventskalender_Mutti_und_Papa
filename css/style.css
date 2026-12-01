@@ -1,0 +1,258 @@
+.kalender{
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+}
+
+.kalender img{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.headline{
+    position: absolute;
+
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 100;
+}
+.headline h1{
+    color:gold;
+    font-size: 18px;
+    text-shadow: 0px 0px 5px white;
+
+    text-align: center;
+    
+}
+.door{
+    position: absolute;
+    width: 9%;
+    height: 5%;
+    background-color: red;
+    opacity:0;
+    border: none;
+    cursor: pointer;
+}
+.door1{
+    top: 50%;
+    left: 36%;
+    height: 4%;
+    width: 9%;
+}
+.door2{
+    top: 73%;
+    left: 59%;
+    height: 4%;
+    width: 8%;
+}
+.door3{
+    top: 59%;
+    left: 46%;
+    height: 4%;
+    width: 9%;   
+}
+.door4{
+    top: 73%;
+    left: 27%;
+    height: 4%;
+    width: 8%;
+}
+.door5{
+    top: 40%;
+    left: 51%;
+    height: 4%;
+    width: 9%;
+}
+.door6{
+    top: 29%;
+    left: 45%;
+    height: 5%;
+    width: 9%;
+}
+.door7{
+    top: 74%;
+    left: 36%;
+    height: 3%;
+    width: 8%;   
+}
+.door8{
+    top: 78%;
+    left: 32%;
+    height: 3%;
+    width: 8%;
+}
+.door9{
+    top: 74%;
+    left: 68%;
+    height: 3%;
+    width: 8%;
+}
+.door10{
+    top: 82%;
+    left: 23%;
+    height: 3%;
+    width: 8%;
+}
+.door11{
+    top: 82%;
+    left: 32%;
+    height: 3%;
+    width: 8%;
+}
+.door12{
+    top: 78%;
+    left: 23%;
+    height: 3%;
+    width: 8%;
+}
+.door13{
+    top: 58%;
+    left: 32%;
+    height: 4%;
+    width: 8%;
+}
+.door14{
+    top: 78%;
+    left: 63%;
+    height: 3%;
+    width: 8%;   
+}
+.door15{
+    top: 82%;
+    left: 63%;
+    height: 3%;
+    width: 8%;
+}
+.door16{
+    top: 78%;
+    left: 72%;
+    height: 3%;
+    width: 8%;
+}
+.door17{
+    top: 35%;
+    left: 45%;
+    height: 4%;
+    width: 9%;
+}
+.door18{
+    top: 50%;
+    left: 46%;
+    height: 4%;
+    width: 9%;    
+}
+.door19{
+    top: 59%;
+    left: 61%;
+    height: 4%;
+    width: 9%;      
+}
+.door20{
+    top: 50%;
+    left: 56%;
+    height: 4%;
+    width: 9%;    
+}
+.door21{
+    top: 82%;
+    left: 72%;
+    height: 3%;
+    width: 8%;
+}
+.door22{
+    top: 64%;
+    left: 46%;
+    height: 3%;
+    width: 9%;
+}
+.door23{
+    top: 40%;
+    left: 40%;
+    height: 4%;
+    width: 9%;    
+}
+.door24{
+    top: 73%;
+    left: 45%;
+    height: 12%;
+    width: 12%;    
+}
+.modal{
+    display:none;
+
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:rgba(0,0,0,0.8);
+
+    z-index:999;
+
+    opacity:0;
+
+    transition:opacity 0.4s ease;
+}
+.modal.show{
+    display:block;
+    opacity:1;
+}
+.modal-content{
+
+    background:white;
+
+    width:90%;
+    max-width:500px;
+
+    max-height:85vh;
+
+    overflow-y:auto;
+
+    margin:20px auto;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    text-align:center;
+}
+
+.modal-content img{
+    display: block;
+
+    width:auto;
+
+    max-width: 100%;
+
+    max-height:40vh;
+
+    margin: 0 auto;
+
+    object-fit:contain;
+
+    border-radius:10px;
+}
+
+#modal-video{
+
+    width:100%;
+
+    max-height:40vh;
+
+    object-fit:contain;
+
+    border-radius:10px;
+}
+
+#close-modal{
+
+    float:right;
+
+    font-size:30px;
+
+    cursor:pointer;
+}
